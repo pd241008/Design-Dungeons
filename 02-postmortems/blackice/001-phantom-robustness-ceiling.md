@@ -29,4 +29,4 @@ We learned that:
 - **Exhaustive Evaluation is Mandatory:** Because the valid discrete state space is extremely small in tabular data, greedy heuristics are unnecessary and harmful. We must use an exhaustive discrete search that iterates over all valid categorical combinations, holds the discrete state fixed, and runs $L_\infty$ PGD exclusively on the continuous features.
 - **Continuous Features Add Noise:** An ablation study on the old baseline NSL-KDD model showed that zeroing all continuous features actually *increased* accuracy (from 80.57% to 82.61%). The decision boundaries are almost entirely load-bearing on 1-2 highly predictive categorical fields.
 
-_See the corresponding ADR: [ADR-001: Canonical Exhaustive Mixed-Norm Evaluation](../01-documentation/adrs/001-canonical-exhaustive-evaluation.md)_
+_See the corresponding ADR: [ADR-001: Canonical Exhaustive Mixed-Norm Evaluation](../../01-documentation/adrs/README.md)_

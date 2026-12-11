@@ -9,7 +9,7 @@
 
 ## ✍️ How to Write an ADR
 
-- Use the single canonical [`adr-template.md`](../adr-template.md).
+- Use the single canonical [`adr-template.md`](../adrs-templates/adr-template.md).
 - One decision per ADR. Record: **Context** (constraints, facts, no bias) →
   **Options Considered** → **Decision** (one-sentence why) → **Consequences**
   (good / bad) → **Revisit When**.
@@ -21,7 +21,7 @@
 ## ⭐ Curated Examples (study these)
 
 Pick the example that matches your decision type, then follow
-[`adr-template.md`](../adr-template.md).
+[`adr-template.md`](../adrs-templates/adr-template.md).
 
 | # | Pattern | Example file | What it demonstrates |
 | :- | :--- | :--- | :--- |
