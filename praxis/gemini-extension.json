@@ -1,0 +1,6 @@
+{
+  "name": "praxis",
+  "version": "0.1.0",
+  "description": "praxis: an engineering playbook. One router, eight verification-first principles, hard constraints with enforcement, six playbooks, and two read-only critics — extracted from production failures, not a best-practices list.",
+  "contextFileName": "GEMINI.md"
+}

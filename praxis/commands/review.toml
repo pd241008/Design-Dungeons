@@ -1,0 +1,7 @@
+description = "Review the current diff against the praxis constraints"
+prompt = """
+Use the `constraint-review` skill on the current diff against the default branch.
+
+Report only findings with severity (P0-P3) and a real `file:line`, then one summary line.
+Do not edit, stage, or commit. Do not restate the diff.
+"""

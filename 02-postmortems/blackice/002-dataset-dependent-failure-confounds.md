@@ -32,4 +32,4 @@ We learned that:
 - **The Methods Do Generalize:** When properly forced to defend categorical permutations with $\alpha_{cat}=1.0$, RSC achieves an incredible 96.17% robust accuracy on UNSW-NB15 (up from 0.00%). Curriculum achieves 24.47% on NSL-KDD (up from 0.00%).
 - **Topology Dictates the Defense:** The optimal defense depends on the dimensionality of the categorical threat space. For simple topologies ($|G|=1$), Standard adversarial training is sufficient. For high-dimensionality topologies ($|G|>1$), RSC acts as a powerful regularizer to prevent overfitting.
 
-_See the corresponding ADR: [ADR-002: Unified Adversarial Training Framework](../01-documentation/adrs/002-unified-adversarial-training.md)_
+_See the corresponding ADR: [ADR-002: Unified Adversarial Training Framework](../../01-documentation/adrs/README.md)_

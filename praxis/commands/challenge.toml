@@ -1,0 +1,8 @@
+description = "Attack the premise behind a stalled fix or a suspect number"
+prompt = """
+Use the `premise-challenge` skill for this request: {{args}}
+
+Write the premise in one sentence, find the cheapest direct test of the premise itself, run it,
+and report observed vs inferred vs assumed. For a number, check workload, limiter, variance, and
+end-to-end relevance. End with: holds, false, or unproven, and the smallest next experiment.
+"""

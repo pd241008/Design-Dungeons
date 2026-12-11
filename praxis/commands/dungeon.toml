@@ -1,0 +1,9 @@
+description = "Start a non-trivial task with the praxis router"
+prompt = """
+Use the `dungeon-mode` skill for this task: {{args}}
+
+Follow it exactly. Restate the goal, data shape, constraints, out-of-scope, and how success
+will be proven. Pick the matching playbook, copy its steps into a todo list, load the
+constraints in scope, and do not declare done until the verification gate is satisfied with
+real output.
+"""
