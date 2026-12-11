@@ -32,10 +32,13 @@ This is not a generic list of "best practices." If a pattern or architecture cho
 | **[08. Async & Queues](./08-async-and-queues/queue-architectures.md)** | Task idempotency, retries, and queue architectures. |
 | **[09. Observability](./09-observability/observability-patterns.md)** | Metrics baselines, logging shapes, and alerting. |
 | **[10. Testing](./10-testing/testing-architecture.md)** | What to test, async job testing, and full-stack test suites. |
+| **[11. Performance](./11-performance/performance-patterns.md)** | Baseline → limiter → one lever → re-measure, with budgets and anti-patterns. |
 | **[12. Deployment](./12-deployment/deployment-patterns.md)** | PM2, containers, and GitHub actions. |
 | **[13. ML & Research](./13-ml-and-research/research-patterns.md)** | Experiment tracking and reproducible repos. |
-| _11. Performance_                            | (Coming soon) Profiling, caching, and concurrency.                 |
-| _14. Code Review_                            | (Coming soon) Checklists and what _not_ to block on.               |
+| **[14. Code Review](./14-code-review/code-review-checklist.md)** | Severity levels, layered review, and what _not_ to block on. |
+| **[15. Security](./15-security/security-standards.md)** | Threat modeling, auth, secrets, dependencies, and incident response. |
+| **[16. AI Collaboration](./16-ai-collaboration/agent-collaboration.md)** | Briefs, constraints, verification, and delegation with agents. |
+| **[🧰 praxis: an engineering playbook](./praxis/)** | The style and constraints as an installable agent pack (Cursor, Claude Code, opencode, Gemini CLI, Codex), including a [voice constraint](./praxis/constraints/voice.md). |
 
 ---
 

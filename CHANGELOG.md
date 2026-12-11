@@ -4,11 +4,38 @@
 
 ---
 
+### December 11, 2026
+
+- ⚡ **Added** [`11-performance/performance-patterns.md`](11-performance/performance-patterns.md):
+  baseline → limiter → one lever → re-measure, performance budgets, and the anti-patterns that
+  produce fake speedups.
+- 🔍 **Added** [`14-code-review/code-review-checklist.md`](14-code-review/code-review-checklist.md):
+  layered review, severity levels (P0–P3), etiquette, and what not to block on.
+- 🛡️ **Added** [`15-security/security-standards.md`](15-security/security-standards.md): STRIDE
+  threat modeling, authn/authz, input/injection, secrets, supply chain, privacy, and incident
+  response.
+- 🤖 **Added** [`16-ai-collaboration/agent-collaboration.md`](16-ai-collaboration/agent-collaboration.md)
+  and a root [`AGENTS.md`](AGENTS.md): how to brief, constrain, verify, and delegate to agents.
+- 🧰 **Added** [`praxis: an engineering playbook`](praxis/README.md), a vendor-neutral agent
+  pack (pstack-style): `dungeon-mode` router, eight principle skills, `constraint-review` /
+  `premise-challenge` critics, hard constraints with enforcement, six playbooks, and two
+  read-only agents (`constraint-reviewer`, `premise-challenger`).
+- 🔌 **Added** harness adapters for five tools — Cursor, Claude Code, opencode, Gemini CLI, and
+  Codex — including a root [`opencode.json`](opencode.json), a `GEMINI.md` extension context,
+  and `.agents/skills/` symlinks for Codex.
+- 🗣️ **Added** [`praxis/constraints/voice.md`](praxis/constraints/voice.md): the writing
+  constraint — first person, concrete numbers, named failure cases, banned filler — so agents
+  write like this repo instead of a vendor README. Rewrote the pack against it.
+- 🔗 **Fixed** six broken relative links in the ADR catalog, CHANGELOG, and BlackIce/OmniStat
+  postmortems.
+
+---
+
 ### September 6, 2026
 
 - 📚 **Refactored** `01-documentation/adrs/` from a bulk project dump (28 files) into a
   **template + curated examples + catalog** model: one canonical template,
-  [`adr-template.md`](01-documentation/adr-template.md), six curated example ADRs in
+  [`adr-template.md`](01-documentation/adrs-templates/adr-template.md), six curated example ADRs in
   `01-documentation/adrs/examples/`, and a
   [`catalog`](01-documentation/adrs/README.md) routing every decision to its canonical
   home in the source project repo (BlackIce 4, ChaosSeal 4, Helios 5, Pissta 9,
@@ -51,7 +78,7 @@
 - ✨ **Added** `00-foundations/engineering-standards.md` translated from the legacy Design Doc PDF.
 - 💅 **Styled** all core markdown files to adhere to the new premium formatting standard.
 - 📖 **Added** `01-documentation/readme-patterns.md` covering project abstract and variant structures.
-- ⚖️ **Added** `01-documentation/adr-template.md` as the standard decision format.
+- ⚖️ **Added** `adr-template.md` as the standard decision format.
 - 📝 **Added** `ADR-003: Dual Auth for Milan` (`01-documentation/adrs/003-milan-dual-auth.md`).
 - 📝 **Added** `ADR-002: CQRS & Append-Only Event Store for DevTrace`.
 - 📝 **Added** `ADR-001: Dropping Redis from OmniStat-Core` (`01-documentation/adrs/001-omnistat-no-redis.md`).
