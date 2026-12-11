@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "praxis",
+  "version": "0.1.0",
+  "description": "praxis: an engineering playbook. One router, eight verification-first principles, hard constraints with enforcement, six playbooks, and two read-only critics — extracted from production failures, not a best-practices list.",
+  "author": {
+    "name": "Design Dungeons"
+  },
+  "homepage": "https://github.com/pd241008",
+  "keywords": [
+    "praxis",
+    "dungeon-mode",
+    "constraints",
+    "playbooks",
+    "principles",
+    "verification",
+    "cursor",
+    "claude-code",
+    "opencode",
+    "gemini-cli",
+    "codex"
+  ]
+}

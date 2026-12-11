@@ -1,0 +1,27 @@
+{
+  "name": "praxis",
+  "displayName": "praxis",
+  "version": "0.1.0",
+  "description": "praxis: an engineering playbook. One router, eight verification-first principles, hard constraints with enforcement, six playbooks, and two read-only critics — extracted from production failures, not a best-practices list.",
+  "author": {
+    "name": "Design Dungeons"
+  },
+  "homepage": "https://github.com/pd241008",
+  "keywords": [
+    "praxis",
+    "dungeon-mode",
+    "constraints",
+    "playbooks",
+    "principles",
+    "verification"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflow",
+    "principles",
+    "review",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
